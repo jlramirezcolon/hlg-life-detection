@@ -22,5 +22,6 @@ glycine removed,S1,0.971,
 "phenylalanine, tyrosine and tryptophan added to abiotic samples at 2% of total abundance",S1,0.775,
 highest-weight conformer only,HLG,0.946,
 "one random conformer per AA (2,000 draws)",HLG,0.961,median; 95% range 0.941-0.979
+"diffuse functions (gas-phase def2-TZVPD shift, 14 AAs)",HLG,0.936,"shifts -1.08 to -0.15 eV, median -0.74 eV"
 "Pearson r, HLG vs S1 (55 AAs)",,,0.82
 "Pearson r, HLG wB97X-D3 vs wB97X-3c (55 AAs)",,,0.943

@@ -4,7 +4,7 @@ bold panel letters. Needs macOS (the Swift helpers place the artwork with Core G
 
   Figure 2: a from the vector artwork PANEL_2A; b redrawn (Gini, weighted mean, weighted variance of the ensemble HLG).
   Figure 3: a, b, c redrawn (30 features; HLG vs MA index wvar; ROC curves).
-  Figure 4: a and c from the vector artwork (PANEL_4A, PANEL_4C); b redrawn (posterior at prior 0.01, n = 3-35); in c, the "Robust" text now says 91%.
+  Figure 4: a and c from the vector artwork (PANEL_4A, PANEL_4C); b redrawn (posterior at prior 0.01, n = 3-35); in c, the "Robust" text credits the HLG variance with 91% accuracy.
   Suppl. ClassificationMethods: a-d redrawn (rank heatmap, AUC, chi-square, MRMR).
 
 Usage: python main_figures.py <repository root> <output dir>
@@ -276,14 +276,14 @@ def figure4(repo_sim, orig, out):
     # panels a and c: vector artwork (PANEL_4A, PANEL_4C)
     P.fit(PANEL_4A, 40, 40, 275, 725)
     sc, cx, ctop = P.fit(PANEL_4C, 1150, 40, 1600, 725)
-    # panel c: the "Robust" box states the classifier accuracy (91%); drawn over the artwork's box, in its coordinates
+    # panel c: the "Robust" box states the accuracy of the HLG-variance classifier (91%); drawn over the artwork's box, in its coordinates
     # (box x 77.6-315.0 pt, y 366.1-420.1 pt from the artwork's top; lines centred at 377.1, 393.9, 410.4 pt)
     pt = lambda ax_, ay_: ((cx + sc * ax_) / P.px, (ctop + sc * ay_) / P.px)
     (bx0, by0), (bx1, by1) = pt(77.6, 366.1), pt(315.0, 420.1)
     box = P.ax(bx0, by0, bx1, by1)
     box.set_xlim(0, 1); box.set_ylim(0, 1); box.axis('off')
     box.add_patch(plt.Rectangle((0, 0), 1, 1, color=(245 / 255, 238 / 255, 222 / 255), transform=box.transAxes))
-    for line, yl in zip(('Classifies biotic and abiotic origins', 'with 91% accuracy using varied', 'analytical techniques'),
+    for line, yl in zip(('HLG variance classifies biotic and', 'abiotic origins with 91% accuracy', 'using varied analytical techniques'),
                         (377.1, 393.9, 410.4)):
         box.text((79.7 - 77.6) / (315.0 - 77.6), 1 - (yl - 366.1) / (420.1 - 366.1), line, fontsize=14.6 * sc,
                  color='#1a1a1a', va='center', ha='left', transform=box.transAxes)

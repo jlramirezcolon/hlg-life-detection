@@ -1,0 +1,15 @@
+amino_acid,state,charge,smiles,xyz,homo_TZVP_Eh,lumo_TZVP_Eh,hlg_TZVP_eV,homo_TZVPD_Eh,lumo_TZVPD_Eh,hlg_TZVPD_eV,shift_eV
+glycine,zwitterionic,0,[NH3+]CC(=O)[O-],diffuse_basis/geometries/glycine.xyz,-0.314772,0.053283,10.0153,-0.318705,0.024661,9.3435,-0.6718
+alanine,zwitterionic,0,C[C@H]([NH3+])C(=O)[O-],diffuse_basis/geometries/alanine.xyz,-0.310939,0.05549,9.9710,-0.314196,0.027067,9.2862,-0.6848
+beta-alanine,zwitterionic,0,[NH3+]CCC(=O)[O-],diffuse_basis/geometries/beta-alanine.xyz,-0.305032,0.060752,9.9535,-0.308536,0.030095,9.2146,-0.7389
+gamma-aminobutyric-acid,zwitterionic,0,[NH3+]CCCC(=O)[O-],diffuse_basis/geometries/gamma-aminobutyric-acid.xyz,-0.294463,0.064685,9.7729,-0.298018,0.032616,8.9970,-0.7759
+5-amino-n-pentanoic-acid,zwitterionic,0,[NH3+]CCCCC(=O)[O-],diffuse_basis/geometries/5-amino-n-pentanoic-acid.xyz,-0.288862,0.062011,9.5477,-0.292359,0.03141,8.8102,-0.7375
+aminocaproic-acid,zwitterionic,0,[NH3+]CCCCCC(=O)[O-],diffuse_basis/geometries/aminocaproic-acid.xyz,-0.280602,0.061678,9.3139,-0.284336,0.030794,8.5751,-0.7388
+"3-amino-2,2-dimethylpropanoic-acid",zwitterionic,0,CC(C)(C[NH3+])C(=O)[O-],"diffuse_basis/geometries/3-amino-2,2-dimethylpropanoic-acid.xyz",-0.311065,0.067236,10.2941,-0.313593,0.032069,9.4059,-0.8882
+beta-aminobutyric-acid,zwitterionic,0,C[C@H]([NH3+])CC(=O)[O-],diffuse_basis/geometries/beta-aminobutyric-acid.xyz,-0.30279,0.062029,9.9272,-0.30609,0.032964,9.2261,-0.7011
+alpha-aminoisobutyric-acid,zwitterionic,0,CC(C)([NH3+])C(=O)[O-],diffuse_basis/geometries/alpha-aminoisobutyric-acid.xyz,-0.312272,0.06291,10.2092,-0.315041,0.033271,9.4781,-0.7312
+aspartic-acid,anionic-form-1,-1,[NH3+][C@@H](CC(=O)[O-])C(=O)[O-],diffuse_basis/geometries/aspartic-acid.xyz,-0.16663,0.189279,9.6848,-0.172029,0.146604,8.6704,-1.0143
+glutamic-acid,anionic-form-1,-1,[NH3+][C@@H](CCC(=O)[O-])C(=O)[O-],diffuse_basis/geometries/glutamic-acid.xyz,-0.172858,0.193153,9.9597,-0.177929,0.148429,8.8807,-1.0790
+histidine,zwitterionic-form-1,0,[NH3+][C@@H](Cc1cnc[nH]1)C(=O)[O-],diffuse_basis/geometries/histidine.xyz,-0.311707,0.048086,9.7905,-0.31292,0.018964,9.0310,-0.7594
+phenylalanine,zwitterionic,0,[NH3+][C@@H](Cc1ccccc1)C(=O)[O-],diffuse_basis/geometries/phenylalanine.xyz,-0.315231,0.042483,9.7339,-0.317854,0.032044,9.5212,-0.2127
+tyrosine,zwitterionic-form-1,0,[NH3+][C@@H](Cc1ccc(O)cc1)C(=O)[O-],diffuse_basis/geometries/tyrosine.xyz,-0.314591,0.040504,9.6626,-0.317265,0.032452,9.5163,-0.1463

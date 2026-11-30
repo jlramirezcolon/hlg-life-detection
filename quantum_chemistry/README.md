@@ -21,6 +21,7 @@ All calculations were run through [Rowan](https://rowansci.com). Psi4 1.11 was u
 | `reference_structures.csv` | Connectivity of each amino acid as given by its name, used by `check_structures.py` |
 | `structure_check.csv` | Result of `check_structures.py` for every conformer |
 | `dscf.csv` | ΔSCF vertical ionization energies and electron affinities of glycine, ε-aminocaproic acid, phenylalanine and tyrosine at up to five levels of theory, with the total energies (Suppl. Table S5) |
+| `diffuse_basis/` | Gas-phase HOMO, LUMO and HLG of 14 amino acids at ωB97X-D3/def2-TZVP and ωB97X-D3/def2-TZVPD, with their geometries (see below) |
 | `frequency_check/` | Harmonic frequencies of every conformer at its optimization level, the imaginary modes and the re-optimization test (see below) |
 
 ## Structure check
@@ -39,6 +40,15 @@ modes (98 modes, median 42i cm⁻¹, `imaginary_modes.csv`), 91 of them rotation
 most affected conformers were displaced along these modes and re-optimized with tight thresholds
 (`reoptimization.csv`); 7 became minima, and the Boltzmann HLG of the affected amino acids changed by at most
 0.034 eV (`reoptimization_ensemble_effect.csv`). The released values use the original geometries.
+
+## Diffuse functions
+
+COSMO solvation could not be combined with def2-TZVPD (it gave an unphysical solvation energy, −47.9 Eh for glycine),
+so the effect of diffuse functions was estimated in the gas phase. For 14 amino acids, `diffuse_basis/diffuse_basis.csv`
+gives the HOMO, LUMO and HLG at ωB97X-D3/def2-TZVP and ωB97X-D3/def2-TZVPD (Psi4, gas phase) on one geometry per amino
+acid, the single geometry of the original submission (`diffuse_basis/geometries/`). def2-TZVPD lowers the HLG by
+0.67–1.08 eV for the aliphatic amino acids and histidine and by 0.15–0.21 eV for phenylalanine and tyrosine.
+`sensitivity/si_sensitivity.py` applies these shifts to the released HLGs to test their effect on the separation.
 
 ## Conventions
 

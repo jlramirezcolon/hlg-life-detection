@@ -144,7 +144,16 @@ lo, med, hi = np.percentile(draws, [2.5, 50, 97.5])
 out.append(dict(test='one random conformer per AA (2,000 draws)', descriptor='HLG', auc=round(med, 3),
                 note=f'median; 95% range {lo:.3f}-{hi:.3f}'))
 
-# 7. S1 against the HLG (Section 2.5, Suppl. Fig. S7a): the AAs of the abundance database
+# 7. diffuse functions (Suppl. Discussion 7.3.4): gas-phase def2-TZVPD minus def2-TZVP HLG for 14 AAs, minus its
+#    median over the 14 (a common shift cannot change wvar; the other AAs are assumed to take the median shift)
+shift = {r['amino_acid']: float(r['shift_eV']) for r in csv.DictReader(open(QC / 'diffuse_basis' / 'diffuse_basis.csv'))}
+med_shift = float(np.median(list(shift.values())))
+hlg_d = values(DESC['HLG']) + np.array([shift.get(n, med_shift) - med_shift for n in names])
+lo_s, hi_s = sorted(shift.values())[0], sorted(shift.values())[-1]
+add('diffuse functions (gas-phase def2-TZVPD shift, 14 AAs)', 'HLG', wvar(hlg_d),
+    f'shifts {lo_s:.2f} to {hi_s:.2f} eV, median {med_shift:.2f} eV')
+
+# 8. S1 against the HLG (Section 2.5, Suppl. Fig. S7a): the AAs of the abundance database
 ab_aa = [r for r in aa_rows if r['in_abundance_database'] == 'True']
 r_s1 = np.corrcoef([float(r['hlg_wB97XD3_TZVP_boltzmann_eV']) for r in ab_aa], [float(r['s1_wB97X_TZVPD_eV']) for r in ab_aa])[0, 1]
 r_fn = np.corrcoef([float(r['hlg_wB97XD3_TZVP_boltzmann_eV']) for r in ab_aa], [float(r['hlg_wB97X3c_boltzmann_eV']) for r in ab_aa])[0, 1]
