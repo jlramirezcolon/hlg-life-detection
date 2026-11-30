@@ -9,7 +9,7 @@ aminocaproic-acid,zwitterionic,0,[NH3+]CCCCCC(=O)[O-],diffuse_basis/geometries/a
 beta-aminobutyric-acid,zwitterionic,0,C[C@H]([NH3+])CC(=O)[O-],diffuse_basis/geometries/beta-aminobutyric-acid.xyz,-0.30279,0.062029,9.9272,-0.30609,0.032964,9.2261,-0.7011
 alpha-aminoisobutyric-acid,zwitterionic,0,CC(C)([NH3+])C(=O)[O-],diffuse_basis/geometries/alpha-aminoisobutyric-acid.xyz,-0.312272,0.06291,10.2092,-0.315041,0.033271,9.4781,-0.7312
 aspartic-acid,anionic-form-1,-1,[NH3+][C@@H](CC(=O)[O-])C(=O)[O-],diffuse_basis/geometries/aspartic-acid.xyz,-0.16663,0.189279,9.6848,-0.172029,0.146604,8.6704,-1.0143
-glutamic-acid,anionic-form-1,-1,[NH3+][C@@H](CCC(=O)[O-])C(=O)[O-],diffuse_basis/geometries/glutamic-acid.xyz,-0.172858,0.193153,9.9597,-0.177929,0.148429,8.8807,-1.0790
+glutamic-acid,anionic-form-1,-1,[NH3+][C@H](CCC(=O)[O-])C(=O)[O-],diffuse_basis/geometries/glutamic-acid.xyz,-0.172858,0.193153,9.9597,-0.177929,0.148429,8.8807,-1.0790
 histidine,zwitterionic-form-1,0,[NH3+][C@@H](Cc1cnc[nH]1)C(=O)[O-],diffuse_basis/geometries/histidine.xyz,-0.311707,0.048086,9.7905,-0.31292,0.018964,9.0310,-0.7594
 phenylalanine,zwitterionic,0,[NH3+][C@@H](Cc1ccccc1)C(=O)[O-],diffuse_basis/geometries/phenylalanine.xyz,-0.315231,0.042483,9.7339,-0.317854,0.032044,9.5212,-0.2127
 tyrosine,zwitterionic-form-1,0,[NH3+][C@@H](Cc1ccc(O)cc1)C(=O)[O-],diffuse_basis/geometries/tyrosine.xyz,-0.314591,0.040504,9.6626,-0.317265,0.032452,9.5163,-0.1463

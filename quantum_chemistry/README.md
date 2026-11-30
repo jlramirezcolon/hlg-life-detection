@@ -22,6 +22,7 @@ All calculations were run through [Rowan](https://rowansci.com). Psi4 1.11 was u
 | `structure_check.csv` | Result of `check_structures.py` for every conformer |
 | `dscf.csv` | ΔSCF vertical ionization energies and electron affinities of glycine, ε-aminocaproic acid, phenylalanine and tyrosine at up to five levels of theory, with the total energies (Suppl. Table S5) |
 | `diffuse_basis/` | Gas-phase HOMO, LUMO and HLG of 14 amino acids at ωB97X-D3/def2-TZVP and ωB97X-D3/def2-TZVPD, with their geometries (see below) |
+| `mndo/` | MNDO/COSMO HOMO, LUMO and HLG of every conformer and per amino acid, with the script that computes them (see below) |
 | `frequency_check/` | Harmonic frequencies of every conformer at its optimization level, the imaginary modes and the re-optimization test (see below) |
 
 ## Structure check
@@ -48,7 +49,17 @@ so the effect of diffuse functions was estimated in the gas phase. For 14 amino 
 gives the HOMO, LUMO and HLG at ωB97X-D3/def2-TZVP and ωB97X-D3/def2-TZVPD (Psi4, gas phase) on one geometry per amino
 acid, the single geometry of the original submission (`diffuse_basis/geometries/`). def2-TZVPD lowers the HLG by
 0.67–1.08 eV for the aliphatic amino acids and histidine and by 0.15–0.21 eV for phenylalanine and tyrosine.
-`sensitivity/si_sensitivity.py` applies these shifts to the released HLGs to test their effect on the separation.
+`sensitivity/si_sensitivity.py` applies these shifts to the released HLGs to test their effect on the separation,
+with the median shift for the amino acids that were not computed. The glutamic acid geometry is the D-form, as in
+`amino_acids.csv`.
+
+## MNDO
+
+The earlier submissions also used an MNDO HLG. It was removed from the manuscript at Reviewer 2's recommendation
+(response to reviewers, point 2.4). `mndo/run_mndo.py` recomputes it on every conformer of this release with the
+MOPAC keywords of the original submission (`MNDO 1SCF EPS=78.4 CHARGE=<q>`, fixed geometry; MOPAC 23.2.5) and writes
+`mndo/mndo_conformers.csv` and `mndo/mndo_amino_acids.csv` (Boltzmann average with the weights of `conformers.csv`, and
+the highest-weight conformer). `sensitivity/si_sensitivity.py` reports the wvar AUC of these values.
 
 ## Conventions
 

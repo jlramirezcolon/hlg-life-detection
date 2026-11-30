@@ -151,9 +151,16 @@ med_shift = float(np.median(list(shift.values())))
 hlg_d = values(DESC['HLG']) + np.array([shift.get(n, med_shift) - med_shift for n in names])
 lo_s, hi_s = sorted(shift.values())[0], sorted(shift.values())[-1]
 add('diffuse functions (gas-phase def2-TZVPD shift, 14 AAs)', 'HLG', wvar(hlg_d),
-    f'shifts {lo_s:.2f} to {hi_s:.2f} eV, median {med_shift:.2f} eV')
+    f'shifts {lo_s:.2f} to {hi_s:.2f} eV, median {med_shift:.2f} eV; the other AAs take the median shift')
 
-# 8. S1 against the HLG (Section 2.5, Suppl. Fig. S7a): the AAs of the abundance database
+# 8. MNDO/COSMO HLG recomputed on the corrected conformer ensembles (response to reviewers, point 2.4; MNDO was removed)
+mndo = {r['amino_acid']: r for r in csv.DictReader(open(QC / 'mndo' / 'mndo_amino_acids.csv'))}
+add('MNDO HLG, corrected conformer ensembles (Boltzmann average)', 'HLG_MNDO',
+    wvar(np.array([float(mndo[n]['hlg_MNDO_boltzmann_eV']) for n in names])), 'removed from the manuscript')
+add('MNDO HLG, corrected structures, highest-weight conformer only', 'HLG_MNDO',
+    wvar(np.array([float(mndo[n]['hlg_MNDO_top_conformer_eV']) for n in names])), 'removed from the manuscript')
+
+# 9. S1 against the HLG (Section 2.5, Suppl. Fig. S7a): the AAs of the abundance database
 ab_aa = [r for r in aa_rows if r['in_abundance_database'] == 'True']
 r_s1 = np.corrcoef([float(r['hlg_wB97XD3_TZVP_boltzmann_eV']) for r in ab_aa], [float(r['s1_wB97X_TZVPD_eV']) for r in ab_aa])[0, 1]
 r_fn = np.corrcoef([float(r['hlg_wB97XD3_TZVP_boltzmann_eV']) for r in ab_aa], [float(r['hlg_wB97X3c_boltzmann_eV']) for r in ab_aa])[0, 1]
