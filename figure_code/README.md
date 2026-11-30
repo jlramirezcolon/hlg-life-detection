@@ -21,4 +21,5 @@ Graphics, so it runs on macOS only.
 
 - **Simulation outputs are not included.** Each `sim.mat` is about 500 MB. Run `simulations.m` first, about 30 min per metric.
 - **Font:** the Helvetica Neue font files are not redistributed. On macOS, `hnfont.py` extracts them from the system font (`/System/Library/Fonts/HelveticaNeue.ttc`) on first use.
+- **Fig. 4c artwork:** the second line of the "Robust" box is left blank in `artwork/Fig4c.pdf`; `main_figures.py` draws it ("with 91% accuracy using varied").
 - **SVG output:** each `.svg` written next to a PDF has live text for editing. The artwork is left out, and a comment in the file gives where to place it.

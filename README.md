@@ -35,7 +35,9 @@ Open MATLAB in the repository folder. Every script uses paths relative to it.
 - **pH Analysis:** dominant protonation state of each AA at pH 7.
 - **References:** literature source of each sample.
 
-**`quantum_chemistry/`** holds the conformer geometries, Boltzmann weights, and per-conformer HOMO, LUMO, HLG and S1 values behind the electronic descriptors (HLG, S1 and dipole moment) (see `quantum_chemistry/README.md`).
+**`quantum_chemistry/`** holds the conformer geometries, Boltzmann weights, and per-conformer HOMO, LUMO, HLG and S1 values behind the electronic descriptors (HLG, S1 and dipole moment), the configuration of every amino acid, a script that checks every geometry against its amino acid, the ΔSCF ionization energies and electron affinities (Suppl. Table S5) and the frequency check of the conformers (see `quantum_chemistry/README.md`).
+
+**`sensitivity/`** reproduces the sensitivity analyses of the Supplementary Information, such as the second functional, removing ε-aminocaproic acid or glycine, unreported aromatic amino acids and the choice of conformers, and the comparison with measured UV absorption (Suppl. Tables S2 and S3) (see `sensitivity/README.md`).
 
 **`settings/`** holds the LUMOS simulation settings: `sim_settings_HLG.xlsx`, and `sim_settings_S1.xlsx` with the S1 bin edges.
 
@@ -56,7 +58,7 @@ Run the analyses in this order:
    ```
    Computes the abundance-weighted mean, variance (wvar) and Gini coefficient of each descriptor (30 features), ranks them for class separation, and trains the classifiers. Two switches near the top of the script control it:
    - `include_S1 = true` adds the optical gap (S1) as an 11th descriptor (33 features).
-   - `ml_predictors` picks the classifier inputs: `'HLG'` (HLG wvar), `'S1'` (S1 wvar, needs `include_S1 = true`) or `'all'`. Together these give the three columns of Suppl. Table S5.
+   - `ml_predictors` picks the classifier inputs: `'HLG'` (HLG wvar), `'S1'` (S1 wvar, needs `include_S1 = true`) or `'all'`. Together these give the three columns of Suppl. Table S1.
 
 3. **LUMOS simulations**
    ```matlab
@@ -87,7 +89,7 @@ Run the analyses in this order:
 | `statistics_table4_*.csv`, `subcategory_ranges_*.csv`, `ranksum_p_values.csv`, `fig1c_values.csv` | Subcategory statistics and pairwise rank-sum tests |
 | `features_per_sample.csv` | The 30 abundance-weighted features of each sample |
 | `metrics_weighted.csv`, `rankings_chi2_mrmr.csv` | Relative entropy, AUC, chi-squared and MRMR scores of each feature (Fig. 3a, Suppl. Fig. S3) |
-| `ml/`, `ml_all_features/`, `ml_S1/` | Classifier results with HLG wvar, all features and S1 wvar as predictors (Suppl. Table S5) |
+| `ml/`, `ml_all_features/`, `ml_S1/` | Classifier results with HLG wvar, all features and S1 wvar as predictors (Suppl. Table S1) |
 | `figures/` | MATLAB versions of the figures (Fig1e and the extra histograms are not in the paper) |
 
 `out_with_S1/` holds the features from the run with `include_S1 = true` (Suppl. Fig. S7b).
@@ -112,8 +114,8 @@ The published layouts are drawn by the Python scripts in `figure_code/` (see its
 
 This repository is dual-licensed by content type.
 
-- **Code** (`*.m`, `code/`, `figure_code/*.py`, `figure_code/*.swift`): GNU Affero General Public License v3.0 only. See [`LICENSE.md`](LICENSE.md). Third-party components keep their own terms: `code/3rdparty/gini/` is BSD-2-Clause (© 2010 Yvan Lengwiler).
-- **Data** (`data/`, `settings/`, `quantum_chemistry/`, `out/`, `out_with_S1/`): Creative Commons Attribution 4.0 International (CC BY 4.0). See [`LICENSE-DATA.md`](LICENSE-DATA.md).
+- **Code** (`*.m`, `code/`, `figure_code/*.py`, `figure_code/*.swift`, `quantum_chemistry/*.py`, `sensitivity/*.py`): GNU Affero General Public License v3.0 only. See [`LICENSE.md`](LICENSE.md). Third-party components keep their own terms: `code/3rdparty/gini/` is BSD-2-Clause (© 2010 Yvan Lengwiler).
+- **Data** (`data/`, `settings/`, `quantum_chemistry/` except its scripts, `out/`, `out_with_S1/`, `sensitivity/*.csv`): Creative Commons Attribution 4.0 International (CC BY 4.0). See [`LICENSE-DATA.md`](LICENSE-DATA.md).
 
 This algorithm is a product of the Planetary eXploration Lab (PXL) at Georgia Tech. We are committed to Open Science and have released this implementation under AGPLv3 so that the life-detection community benefits from transparent, peer-reviewed methods.
 

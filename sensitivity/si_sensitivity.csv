@@ -1,0 +1,26 @@
+test,descriptor,auc,note
+all AAs,HLG,0.956,
+all AAs,HLG_3c,0.738,
+all AAs,S1,0.964,
+all AAs,S1_3c,0.963,
+all AAs,S1_bright,0.881,
+operating points (Suppl. Table S3),HLG,0.956,"overlap 14 (7.4%), TPR at 0% FPR 0.839, at 2% FPR 0.839"
+operating points (Suppl. Table S3),S1,0.964,"overlap 6 (3.2%), TPR at 0% FPR 0.897, at 2% FPR 0.943"
+epsilon-aminocaproic acid removed,HLG,0.967,
+epsilon-aminocaproic acid removed,HLG_3c,0.883,
+epsilon-aminocaproic acid removed,S1,0.954,
+epsilon-aminocaproic acid removed,S1_3c,0.953,
+glycine removed,HLG,0.977,
+glycine removed,S1,0.971,
+"histidine, phenylalanine, tyrosine and tryptophan removed",HLG,0.579,
+"histidine, phenylalanine, tyrosine and tryptophan removed",S1,0.751,
+"phenylalanine, tyrosine and tryptophan added to abiotic samples at 0.5% of total abundance",HLG,0.899,
+"phenylalanine, tyrosine and tryptophan added to abiotic samples at 0.5% of total abundance",S1,0.917,
+"phenylalanine, tyrosine and tryptophan added to abiotic samples at 1% of total abundance",HLG,0.831,
+"phenylalanine, tyrosine and tryptophan added to abiotic samples at 1% of total abundance",S1,0.868,
+"phenylalanine, tyrosine and tryptophan added to abiotic samples at 2% of total abundance",HLG,0.679,
+"phenylalanine, tyrosine and tryptophan added to abiotic samples at 2% of total abundance",S1,0.775,
+highest-weight conformer only,HLG,0.946,
+"one random conformer per AA (2,000 draws)",HLG,0.961,median; 95% range 0.941-0.979
+"Pearson r, HLG vs S1 (55 AAs)",,,0.82
+"Pearson r, HLG wB97X-D3 vs wB97X-3c (55 AAs)",,,0.943

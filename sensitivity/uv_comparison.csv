@@ -1,0 +1,4 @@
+amino_acid,s1_computed_eV,measured_nm,measured_eV,difference_eV
+tryptophan,5.08,280,4.43,0.65
+tyrosine,5.16,275,4.51,0.66
+phenylalanine,5.49,257,4.82,0.67

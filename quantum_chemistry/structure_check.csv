@@ -1,0 +1,227 @@
+amino_acid,state,conformer,xyz,geometry_smiles,identity,smiles,charge,geometry_configuration,configuration,all_ok
+1-aminocyclopropane-1-carboxylic-acid,zwitterionic,1,geometries/1-aminocyclopropane-1-carboxylic-acid__zwitterionic__c1.xyz,[NH3+]C1(C(=O)[O-])CC1,True,True,True,achiral,True,True
+2-methylglutamic-acid,anionic-form-1,5,geometries/2-methylglutamic-acid__anionic-form-1__c5.xyz,C[C@]([NH3+])(CCC(=O)[O-])C(=O)[O-],True,True,True,(2S),True,True
+2-methylglutamic-acid,anionic-form-1,6,geometries/2-methylglutamic-acid__anionic-form-1__c6.xyz,C[C@]([NH3+])(CCC(=O)[O-])C(=O)[O-],True,True,True,(2S),True,True
+"3-amino-2,2-dimethylpropanoic-acid",zwitterionic,1,"geometries/3-amino-2,2-dimethylpropanoic-acid__zwitterionic__c1.xyz",CC(C)(C[NH3+])C(=O)[O-],True,True,True,achiral,True,True
+3-amino-2-(hydroxy-methyl)propanoic-acid,zwitterionic-form-1,1,geometries/3-amino-2-(hydroxy-methyl)propanoic-acid__zwitterionic-form-1__c1.xyz,[NH3+]C[C@@H](CO)C(=O)[O-],True,True,True,(2S),True,True
+3-amino-2-(hydroxy-methyl)propanoic-acid,zwitterionic-form-1,2,geometries/3-amino-2-(hydroxy-methyl)propanoic-acid__zwitterionic-form-1__c2.xyz,[NH3+]C[C@@H](CO)C(=O)[O-],True,True,True,(2S),True,True
+3-amino-2-(hydroxy-methyl)propanoic-acid,zwitterionic-form-1,3,geometries/3-amino-2-(hydroxy-methyl)propanoic-acid__zwitterionic-form-1__c3.xyz,[NH3+]C[C@@H](CO)C(=O)[O-],True,True,True,(2S),True,True
+3-amino-2-(hydroxy-methyl)propanoic-acid,zwitterionic-form-1,5,geometries/3-amino-2-(hydroxy-methyl)propanoic-acid__zwitterionic-form-1__c5.xyz,[NH3+]C[C@@H](CO)C(=O)[O-],True,True,True,(2S),True,True
+3-amino-2-(hydroxy-methyl)propanoic-acid,zwitterionic-form-1,6,geometries/3-amino-2-(hydroxy-methyl)propanoic-acid__zwitterionic-form-1__c6.xyz,[NH3+]C[C@@H](CO)C(=O)[O-],True,True,True,(2S),True,True
+3-amino-3-methylbutyric-acid,zwitterionic,1,geometries/3-amino-3-methylbutyric-acid__zwitterionic__c1.xyz,CC(C)([NH3+])CC(=O)[O-],True,True,True,achiral,True,True
+3-amino-3-methylbutyric-acid,zwitterionic,2,geometries/3-amino-3-methylbutyric-acid__zwitterionic__c2.xyz,CC(C)([NH3+])CC(=O)[O-],True,True,True,achiral,True,True
+3-amino-3-methylbutyric-acid,zwitterionic,3,geometries/3-amino-3-methylbutyric-acid__zwitterionic__c3.xyz,CC(C)([NH3+])CC(=O)[O-],True,True,True,achiral,True,True
+3-amino-n-pentanoic-acid,zwitterionic,1,geometries/3-amino-n-pentanoic-acid__zwitterionic__c1.xyz,CC[C@@H]([NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+3-amino-n-pentanoic-acid,zwitterionic,2,geometries/3-amino-n-pentanoic-acid__zwitterionic__c2.xyz,CC[C@@H]([NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+3-amino-n-pentanoic-acid,zwitterionic,3,geometries/3-amino-n-pentanoic-acid__zwitterionic__c3.xyz,CC[C@@H]([NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+3-amino-n-pentanoic-acid,zwitterionic,5,geometries/3-amino-n-pentanoic-acid__zwitterionic__c5.xyz,CC[C@@H]([NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+3-amino-n-pentanoic-acid,zwitterionic,6,geometries/3-amino-n-pentanoic-acid__zwitterionic__c6.xyz,CC[C@@H]([NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+3-amino-n-pentanoic-acid,zwitterionic,7,geometries/3-amino-n-pentanoic-acid__zwitterionic__c7.xyz,CC[C@@H]([NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+3-hydroxyaspartic-acid,anionic-form-1,1,geometries/3-hydroxyaspartic-acid__anionic-form-1__c1.xyz,[NH3+][C@H](C(=O)[O-])[C@H](O)C(=O)[O-],True,True,True,"L (2S,3S)",True,True
+3-hydroxyaspartic-acid,anionic-form-1,2,geometries/3-hydroxyaspartic-acid__anionic-form-1__c2.xyz,[NH3+][C@H](C(=O)[O-])[C@H](O)C(=O)[O-],True,True,True,"L (2S,3S)",True,True
+3-hydroxyaspartic-acid,anionic-form-1,3,geometries/3-hydroxyaspartic-acid__anionic-form-1__c3.xyz,[NH3+][C@H](C(=O)[O-])[C@H](O)C(=O)[O-],True,True,True,"L (2S,3S)",True,True
+3-hydroxyaspartic-acid,anionic-form-1,4,geometries/3-hydroxyaspartic-acid__anionic-form-1__c4.xyz,[NH3+][C@H](C(=O)[O-])[C@H](O)C(=O)[O-],True,True,True,"L (2S,3S)",True,True
+3-hydroxyaspartic-acid,anionic-form-1,5,geometries/3-hydroxyaspartic-acid__anionic-form-1__c5.xyz,[NH3+][C@H](C(=O)[O-])[C@H](O)C(=O)[O-],True,True,True,"L (2S,3S)",True,True
+4-amino-2-hydroxybutyric-acid,zwitterionic-form-1,2,geometries/4-amino-2-hydroxybutyric-acid__zwitterionic-form-1__c2.xyz,[NH3+]CC[C@@H](O)C(=O)[O-],True,True,True,(2R),True,True
+4-amino-2-hydroxybutyric-acid,zwitterionic-form-1,3,geometries/4-amino-2-hydroxybutyric-acid__zwitterionic-form-1__c3.xyz,[NH3+]CC[C@@H](O)C(=O)[O-],True,True,True,(2R),True,True
+4-amino-2-hydroxybutyric-acid,zwitterionic-form-1,4,geometries/4-amino-2-hydroxybutyric-acid__zwitterionic-form-1__c4.xyz,[NH3+]CC[C@@H](O)C(=O)[O-],True,True,True,(2R),True,True
+4-amino-2-hydroxybutyric-acid,zwitterionic-form-1,6,geometries/4-amino-2-hydroxybutyric-acid__zwitterionic-form-1__c6.xyz,[NH3+]CC[C@@H](O)C(=O)[O-],True,True,True,(2R),True,True
+4-amino-2-hydroxybutyric-acid,zwitterionic-form-1,7,geometries/4-amino-2-hydroxybutyric-acid__zwitterionic-form-1__c7.xyz,[NH3+]CC[C@@H](O)C(=O)[O-],True,True,True,(2R),True,True
+4-amino-2-hydroxybutyric-acid,zwitterionic-form-1,8,geometries/4-amino-2-hydroxybutyric-acid__zwitterionic-form-1__c8.xyz,[NH3+]CC[C@@H](O)C(=O)[O-],True,True,True,(2R),True,True
+4-amino-2-methylbutyric-acid,zwitterionic,1,geometries/4-amino-2-methylbutyric-acid__zwitterionic__c1.xyz,C[C@@H](CC[NH3+])C(=O)[O-],True,True,True,(2S),True,True
+4-amino-2-methylbutyric-acid,zwitterionic,3,geometries/4-amino-2-methylbutyric-acid__zwitterionic__c3.xyz,C[C@@H](CC[NH3+])C(=O)[O-],True,True,True,(2S),True,True
+4-amino-2-methylbutyric-acid,zwitterionic,4,geometries/4-amino-2-methylbutyric-acid__zwitterionic__c4.xyz,C[C@@H](CC[NH3+])C(=O)[O-],True,True,True,(2S),True,True
+4-amino-3-hydroxybutyric-acid,zwitterionic-form-1,2,geometries/4-amino-3-hydroxybutyric-acid__zwitterionic-form-1__c2.xyz,[NH3+]C[C@H](O)CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-hydroxybutyric-acid,zwitterionic-form-1,3,geometries/4-amino-3-hydroxybutyric-acid__zwitterionic-form-1__c3.xyz,[NH3+]C[C@H](O)CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-hydroxybutyric-acid,zwitterionic-form-1,6,geometries/4-amino-3-hydroxybutyric-acid__zwitterionic-form-1__c6.xyz,[NH3+]C[C@H](O)CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-hydroxybutyric-acid,zwitterionic-form-1,7,geometries/4-amino-3-hydroxybutyric-acid__zwitterionic-form-1__c7.xyz,[NH3+]C[C@H](O)CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-hydroxybutyric-acid,zwitterionic-form-1,8,geometries/4-amino-3-hydroxybutyric-acid__zwitterionic-form-1__c8.xyz,[NH3+]C[C@H](O)CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-methylbutyric-acid,zwitterionic,1,geometries/4-amino-3-methylbutyric-acid__zwitterionic__c1.xyz,C[C@@H](C[NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-methylbutyric-acid,zwitterionic,2,geometries/4-amino-3-methylbutyric-acid__zwitterionic__c2.xyz,C[C@@H](C[NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-methylbutyric-acid,zwitterionic,3,geometries/4-amino-3-methylbutyric-acid__zwitterionic__c3.xyz,C[C@@H](C[NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-methylbutyric-acid,zwitterionic,4,geometries/4-amino-3-methylbutyric-acid__zwitterionic__c4.xyz,C[C@@H](C[NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-methylbutyric-acid,zwitterionic,5,geometries/4-amino-3-methylbutyric-acid__zwitterionic__c5.xyz,C[C@@H](C[NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-methylbutyric-acid,zwitterionic,6,geometries/4-amino-3-methylbutyric-acid__zwitterionic__c6.xyz,C[C@@H](C[NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-3-methylbutyric-acid,zwitterionic,7,geometries/4-amino-3-methylbutyric-acid__zwitterionic__c7.xyz,C[C@@H](C[NH3+])CC(=O)[O-],True,True,True,(3R),True,True
+4-amino-n-pentanoic-acid,zwitterionic,1,geometries/4-amino-n-pentanoic-acid__zwitterionic__c1.xyz,C[C@@H]([NH3+])CCC(=O)[O-],True,True,True,(4R),True,True
+4-amino-n-pentanoic-acid,zwitterionic,2,geometries/4-amino-n-pentanoic-acid__zwitterionic__c2.xyz,C[C@@H]([NH3+])CCC(=O)[O-],True,True,True,(4R),True,True
+4-amino-n-pentanoic-acid,zwitterionic,3,geometries/4-amino-n-pentanoic-acid__zwitterionic__c3.xyz,C[C@@H]([NH3+])CCC(=O)[O-],True,True,True,(4R),True,True
+4-amino-n-pentanoic-acid,zwitterionic,4,geometries/4-amino-n-pentanoic-acid__zwitterionic__c4.xyz,C[C@@H]([NH3+])CCC(=O)[O-],True,True,True,(4R),True,True
+4-amino-n-pentanoic-acid,zwitterionic,5,geometries/4-amino-n-pentanoic-acid__zwitterionic__c5.xyz,C[C@@H]([NH3+])CCC(=O)[O-],True,True,True,(4R),True,True
+4-amino-n-pentanoic-acid,zwitterionic,6,geometries/4-amino-n-pentanoic-acid__zwitterionic__c6.xyz,C[C@@H]([NH3+])CCC(=O)[O-],True,True,True,(4R),True,True
+5-amino-n-pentanoic-acid,zwitterionic,2,geometries/5-amino-n-pentanoic-acid__zwitterionic__c2.xyz,[NH3+]CCCCC(=O)[O-],True,True,True,achiral,True,True
+5-amino-n-pentanoic-acid,zwitterionic,3,geometries/5-amino-n-pentanoic-acid__zwitterionic__c3.xyz,[NH3+]CCCCC(=O)[O-],True,True,True,achiral,True,True
+5-amino-n-pentanoic-acid,zwitterionic,4,geometries/5-amino-n-pentanoic-acid__zwitterionic__c4.xyz,[NH3+]CCCCC(=O)[O-],True,True,True,achiral,True,True
+5-amino-n-pentanoic-acid,zwitterionic,5,geometries/5-amino-n-pentanoic-acid__zwitterionic__c5.xyz,[NH3+]CCCCC(=O)[O-],True,True,True,achiral,True,True
+5-amino-n-pentanoic-acid,zwitterionic,9,geometries/5-amino-n-pentanoic-acid__zwitterionic__c9.xyz,[NH3+]CCCCC(=O)[O-],True,True,True,achiral,True,True
+alanine,zwitterionic,1,geometries/alanine__zwitterionic__c1.xyz,C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+alloisoleucine,zwitterionic,1,geometries/alloisoleucine__zwitterionic__c1.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+alloisoleucine,zwitterionic,2,geometries/alloisoleucine__zwitterionic__c2.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+alloisoleucine,zwitterionic,3,geometries/alloisoleucine__zwitterionic__c3.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+alloisoleucine,zwitterionic,4,geometries/alloisoleucine__zwitterionic__c4.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+alloisoleucine,zwitterionic,5,geometries/alloisoleucine__zwitterionic__c5.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+alloisoleucine,zwitterionic,6,geometries/alloisoleucine__zwitterionic__c6.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+alloisoleucine,zwitterionic,7,geometries/alloisoleucine__zwitterionic__c7.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+alloisoleucine,zwitterionic,8,geometries/alloisoleucine__zwitterionic__c8.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+alloisoleucine,zwitterionic,9,geometries/alloisoleucine__zwitterionic__c9.xyz,CC[C@@H](C)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+allothreonine,zwitterionic-form-1,1,geometries/allothreonine__zwitterionic-form-1__c1.xyz,C[C@@H](O)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+allothreonine,zwitterionic-form-1,2,geometries/allothreonine__zwitterionic-form-1__c2.xyz,C[C@@H](O)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+allothreonine,zwitterionic-form-1,3,geometries/allothreonine__zwitterionic-form-1__c3.xyz,C[C@@H](O)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+alpha-aminoadipic-acid,anionic-form-1,1,geometries/alpha-aminoadipic-acid__anionic-form-1__c1.xyz,[NH3+][C@@H](CCCC(=O)[O-])C(=O)[O-],True,True,True,L (2S),True,True
+alpha-aminoadipic-acid,anionic-form-1,4,geometries/alpha-aminoadipic-acid__anionic-form-1__c4.xyz,[NH3+][C@@H](CCCC(=O)[O-])C(=O)[O-],True,True,True,L (2S),True,True
+alpha-aminobutyric-acid,zwitterionic,1,geometries/alpha-aminobutyric-acid__zwitterionic__c1.xyz,CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+alpha-aminobutyric-acid,zwitterionic,2,geometries/alpha-aminobutyric-acid__zwitterionic__c2.xyz,CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+alpha-aminobutyric-acid,zwitterionic,3,geometries/alpha-aminobutyric-acid__zwitterionic__c3.xyz,CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+alpha-aminoisobutyric-acid,zwitterionic,1,geometries/alpha-aminoisobutyric-acid__zwitterionic__c1.xyz,CC(C)([NH3+])C(=O)[O-],True,True,True,achiral,True,True
+aminocaproic-acid,zwitterionic,3,geometries/aminocaproic-acid__zwitterionic__c3.xyz,[NH3+]CCCCCC(=O)[O-],True,True,True,achiral,True,True
+aminocaproic-acid,zwitterionic,4,geometries/aminocaproic-acid__zwitterionic__c4.xyz,[NH3+]CCCCCC(=O)[O-],True,True,True,achiral,True,True
+aminocaproic-acid,zwitterionic,5,geometries/aminocaproic-acid__zwitterionic__c5.xyz,[NH3+]CCCCCC(=O)[O-],True,True,True,achiral,True,True
+aminocaproic-acid,zwitterionic,7,geometries/aminocaproic-acid__zwitterionic__c7.xyz,[NH3+]CCCCCC(=O)[O-],True,True,True,achiral,True,True
+aminocaproic-acid,zwitterionic,11,geometries/aminocaproic-acid__zwitterionic__c11.xyz,[NH3+]CCCCCC(=O)[O-],True,True,True,achiral,True,True
+aminocaproic-acid,zwitterionic,17,geometries/aminocaproic-acid__zwitterionic__c17.xyz,[NH3+]CCCCCC(=O)[O-],True,True,True,achiral,True,True
+aminocaproic-acid,zwitterionic,18,geometries/aminocaproic-acid__zwitterionic__c18.xyz,[NH3+]CCCCCC(=O)[O-],True,True,True,achiral,True,True
+aminocaproic-acid,zwitterionic,20,geometries/aminocaproic-acid__zwitterionic__c20.xyz,[NH3+]CCCCCC(=O)[O-],True,True,True,achiral,True,True
+arginine,cationic,1,geometries/arginine__cationic__c1.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,2,geometries/arginine__cationic__c2.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,3,geometries/arginine__cationic__c3.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,4,geometries/arginine__cationic__c4.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,5,geometries/arginine__cationic__c5.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,6,geometries/arginine__cationic__c6.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,7,geometries/arginine__cationic__c7.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,8,geometries/arginine__cationic__c8.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,9,geometries/arginine__cationic__c9.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,10,geometries/arginine__cationic__c10.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,11,geometries/arginine__cationic__c11.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,12,geometries/arginine__cationic__c12.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+arginine,cationic,13,geometries/arginine__cationic__c13.xyz,NC(N)=[NH+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+asparagine,zwitterionic-form-1,1,geometries/asparagine__zwitterionic-form-1__c1.xyz,NC(=O)C[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+asparagine,zwitterionic-form-1,2,geometries/asparagine__zwitterionic-form-1__c2.xyz,NC(=O)C[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+asparagine,zwitterionic-form-1,4,geometries/asparagine__zwitterionic-form-1__c4.xyz,NC(=O)C[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+aspartic-acid,anionic-form-1,1,geometries/aspartic-acid__anionic-form-1__c1.xyz,[NH3+][C@@H](CC(=O)[O-])C(=O)[O-],True,True,True,L (2S),True,True
+aspartic-acid,anionic-form-1,2,geometries/aspartic-acid__anionic-form-1__c2.xyz,[NH3+][C@@H](CC(=O)[O-])C(=O)[O-],True,True,True,L (2S),True,True
+beta-(aminomethyl)-succinic-acid,anionic-form-1,1,geometries/beta-(aminomethyl)-succinic-acid__anionic-form-1__c1.xyz,[NH3+]C[C@@H](CC(=O)[O-])C(=O)[O-],True,True,True,(2R),True,True
+beta-(aminomethyl)-succinic-acid,anionic-form-1,2,geometries/beta-(aminomethyl)-succinic-acid__anionic-form-1__c2.xyz,[NH3+]C[C@@H](CC(=O)[O-])C(=O)[O-],True,True,True,(2R),True,True
+beta-alanine,zwitterionic,1,geometries/beta-alanine__zwitterionic__c1.xyz,[NH3+]CCC(=O)[O-],True,True,True,achiral,True,True
+beta-aminobutyric-acid,zwitterionic,1,geometries/beta-aminobutyric-acid__zwitterionic__c1.xyz,C[C@H]([NH3+])CC(=O)[O-],True,True,True,(3S),True,True
+beta-aminobutyric-acid,zwitterionic,2,geometries/beta-aminobutyric-acid__zwitterionic__c2.xyz,C[C@H]([NH3+])CC(=O)[O-],True,True,True,(3S),True,True
+beta-aminoisobutyric-acid,zwitterionic,1,geometries/beta-aminoisobutyric-acid__zwitterionic__c1.xyz,C[C@@H](C[NH3+])C(=O)[O-],True,True,True,(2S),True,True
+beta-aminoisobutyric-acid,zwitterionic,2,geometries/beta-aminoisobutyric-acid__zwitterionic__c2.xyz,C[C@@H](C[NH3+])C(=O)[O-],True,True,True,(2S),True,True
+beta-homoserine,zwitterionic-form-1,1,geometries/beta-homoserine__zwitterionic-form-1__c1.xyz,[NH3+][C@H](CO)CC(=O)[O-],True,True,True,(3S),True,True
+beta-homoserine,zwitterionic-form-1,2,geometries/beta-homoserine__zwitterionic-form-1__c2.xyz,[NH3+][C@H](CO)CC(=O)[O-],True,True,True,(3S),True,True
+beta-homoserine,zwitterionic-form-1,5,geometries/beta-homoserine__zwitterionic-form-1__c5.xyz,[NH3+][C@H](CO)CC(=O)[O-],True,True,True,(3S),True,True
+beta-isothreonine,zwitterionic-form-1,1,geometries/beta-isothreonine__zwitterionic-form-1__c1.xyz,C[C@@H]([NH3+])[C@H](O)C(=O)[O-],True,True,True,"(2S,3R)",True,True
+beta-isothreonine,zwitterionic-form-1,2,geometries/beta-isothreonine__zwitterionic-form-1__c2.xyz,C[C@@H]([NH3+])[C@H](O)C(=O)[O-],True,True,True,"(2S,3R)",True,True
+cysteine,zwitterionic-form-1,1,geometries/cysteine__zwitterionic-form-1__c1.xyz,[NH3+][C@@H](CS)C(=O)[O-],True,True,True,L (2R),True,True
+cysteine,zwitterionic-form-1,2,geometries/cysteine__zwitterionic-form-1__c2.xyz,[NH3+][C@@H](CS)C(=O)[O-],True,True,True,L (2R),True,True
+gamma-aminobutyric-acid,zwitterionic,2,geometries/gamma-aminobutyric-acid__zwitterionic__c2.xyz,[NH3+]CCCC(=O)[O-],True,True,True,achiral,True,True
+gamma-aminobutyric-acid,zwitterionic,5,geometries/gamma-aminobutyric-acid__zwitterionic__c5.xyz,[NH3+]CCCC(=O)[O-],True,True,True,achiral,True,True
+glutamic-acid,anionic-form-1,1,geometries/glutamic-acid__anionic-form-1__c1.xyz,[NH3+][C@H](CCC(=O)[O-])C(=O)[O-],True,True,True,D (2R),True,True
+glutamic-acid,anionic-form-1,2,geometries/glutamic-acid__anionic-form-1__c2.xyz,[NH3+][C@H](CCC(=O)[O-])C(=O)[O-],True,True,True,D (2R),True,True
+glutamic-acid,anionic-form-1,4,geometries/glutamic-acid__anionic-form-1__c4.xyz,[NH3+][C@H](CCC(=O)[O-])C(=O)[O-],True,True,True,D (2R),True,True
+glutamine,zwitterionic-form-1,1,geometries/glutamine__zwitterionic-form-1__c1.xyz,NC(=O)CC[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+glutamine,zwitterionic-form-1,2,geometries/glutamine__zwitterionic-form-1__c2.xyz,NC(=O)CC[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+glutamine,zwitterionic-form-1,3,geometries/glutamine__zwitterionic-form-1__c3.xyz,NC(=O)CC[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+glutamine,zwitterionic-form-1,6,geometries/glutamine__zwitterionic-form-1__c6.xyz,NC(=O)CC[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+glycine,zwitterionic,1,geometries/glycine__zwitterionic__c1.xyz,[NH3+]CC(=O)[O-],True,True,True,achiral,True,True
+histidine,zwitterionic-form-1,3,geometries/histidine__zwitterionic-form-1__c3.xyz,[NH3+][C@@H](Cc1cnc[nH]1)C(=O)[O-],True,True,True,L (2S),True,True
+homocysteic-acid,anionic-form-1,1,geometries/homocysteic-acid__anionic-form-1__c1.xyz,[NH3+][C@@H](CCS(=O)(=O)[O-])C(=O)[O-],True,True,True,L (2S),True,True
+homocysteic-acid,anionic-form-1,2,geometries/homocysteic-acid__anionic-form-1__c2.xyz,[NH3+][C@@H](CCS(=O)(=O)[O-])C(=O)[O-],True,True,True,L (2S),True,True
+homocysteic-acid,anionic-form-1,3,geometries/homocysteic-acid__anionic-form-1__c3.xyz,[NH3+][C@@H](CCS(=O)(=O)[O-])C(=O)[O-],True,True,True,L (2S),True,True
+homoserine,zwitterionic-form-1,2,geometries/homoserine__zwitterionic-form-1__c2.xyz,[NH3+][C@H](CCO)C(=O)[O-],True,True,True,D (2R),True,True
+homoserine,zwitterionic-form-1,3,geometries/homoserine__zwitterionic-form-1__c3.xyz,[NH3+][C@H](CCO)C(=O)[O-],True,True,True,D (2R),True,True
+homoserine,zwitterionic-form-1,11,geometries/homoserine__zwitterionic-form-1__c11.xyz,[NH3+][C@H](CCO)C(=O)[O-],True,True,True,D (2R),True,True
+hydroxylysine,cationic-form-1,5,geometries/hydroxylysine__cationic-form-1__c5.xyz,[NH3+]C[C@H](O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,5R)",True,True
+hydroxylysine,cationic-form-1,7,geometries/hydroxylysine__cationic-form-1__c7.xyz,[NH3+]C[C@H](O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,5R)",True,True
+hydroxylysine,cationic-form-1,8,geometries/hydroxylysine__cationic-form-1__c8.xyz,[NH3+]C[C@H](O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,5R)",True,True
+isoleucine,zwitterionic,1,geometries/isoleucine__zwitterionic__c1.xyz,CC[C@@H](C)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+isoleucine,zwitterionic,2,geometries/isoleucine__zwitterionic__c2.xyz,CC[C@@H](C)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+isoleucine,zwitterionic,3,geometries/isoleucine__zwitterionic__c3.xyz,CC[C@@H](C)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+isoleucine,zwitterionic,4,geometries/isoleucine__zwitterionic__c4.xyz,CC[C@@H](C)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+isoleucine,zwitterionic,5,geometries/isoleucine__zwitterionic__c5.xyz,CC[C@@H](C)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+isoleucine,zwitterionic,11,geometries/isoleucine__zwitterionic__c11.xyz,CC[C@@H](C)[C@@H]([NH3+])C(=O)[O-],True,True,True,"D (2R,3R)",True,True
+isoserine,zwitterionic-form-1,1,geometries/isoserine__zwitterionic-form-1__c1.xyz,[NH3+]C[C@@H](O)C(=O)[O-],True,True,True,(2R),True,True
+isoserine,zwitterionic-form-1,2,geometries/isoserine__zwitterionic-form-1__c2.xyz,[NH3+]C[C@@H](O)C(=O)[O-],True,True,True,(2R),True,True
+isovaline,zwitterionic,1,geometries/isovaline__zwitterionic__c1.xyz,CC[C@](C)([NH3+])C(=O)[O-],True,True,True,(2S),True,True
+isovaline,zwitterionic,2,geometries/isovaline__zwitterionic__c2.xyz,CC[C@](C)([NH3+])C(=O)[O-],True,True,True,(2S),True,True
+isovaline,zwitterionic,3,geometries/isovaline__zwitterionic__c3.xyz,CC[C@](C)([NH3+])C(=O)[O-],True,True,True,(2S),True,True
+leucine,zwitterionic,1,geometries/leucine__zwitterionic__c1.xyz,CC(C)C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+leucine,zwitterionic,2,geometries/leucine__zwitterionic__c2.xyz,CC(C)C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+leucine,zwitterionic,3,geometries/leucine__zwitterionic__c3.xyz,CC(C)C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+leucine,zwitterionic,7,geometries/leucine__zwitterionic__c7.xyz,CC(C)C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+leucine,zwitterionic,8,geometries/leucine__zwitterionic__c8.xyz,CC(C)C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+leucine,zwitterionic,9,geometries/leucine__zwitterionic__c9.xyz,CC(C)C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+leucine,zwitterionic,10,geometries/leucine__zwitterionic__c10.xyz,CC(C)C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+leucine,zwitterionic,11,geometries/leucine__zwitterionic__c11.xyz,CC(C)C[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+lysine,cationic-form-1,1,geometries/lysine__cationic-form-1__c1.xyz,[NH3+]CCCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+lysine,cationic-form-1,3,geometries/lysine__cationic-form-1__c3.xyz,[NH3+]CCCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+lysine,cationic-form-1,4,geometries/lysine__cationic-form-1__c4.xyz,[NH3+]CCCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+lysine,cationic-form-1,5,geometries/lysine__cationic-form-1__c5.xyz,[NH3+]CCCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+lysine,cationic-form-1,7,geometries/lysine__cationic-form-1__c7.xyz,[NH3+]CCCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+lysine,cationic-form-1,10,geometries/lysine__cationic-form-1__c10.xyz,[NH3+]CCCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine,zwitterionic,6,geometries/methionine__zwitterionic__c6.xyz,CSCC[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+methionine,zwitterionic,15,geometries/methionine__zwitterionic__c15.xyz,CSCC[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+methionine,zwitterionic,19,geometries/methionine__zwitterionic__c19.xyz,CSCC[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+methionine-sulfone,zwitterionic-form-1,1,geometries/methionine-sulfone__zwitterionic-form-1__c1.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfone,zwitterionic-form-1,2,geometries/methionine-sulfone__zwitterionic-form-1__c2.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfone,zwitterionic-form-1,3,geometries/methionine-sulfone__zwitterionic-form-1__c3.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfone,zwitterionic-form-1,5,geometries/methionine-sulfone__zwitterionic-form-1__c5.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfone,zwitterionic-form-1,7,geometries/methionine-sulfone__zwitterionic-form-1__c7.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfone,zwitterionic-form-1,9,geometries/methionine-sulfone__zwitterionic-form-1__c9.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfone,zwitterionic-form-1,10,geometries/methionine-sulfone__zwitterionic-form-1__c10.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfone,zwitterionic-form-1,11,geometries/methionine-sulfone__zwitterionic-form-1__c11.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfone,zwitterionic-form-1,13,geometries/methionine-sulfone__zwitterionic-form-1__c13.xyz,CS(=O)(=O)CC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+methionine-sulfoxide,zwitterionic-form-1,3,geometries/methionine-sulfoxide__zwitterionic-form-1__c3.xyz,C[S@+]([O-])CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,sulfoxide S)",True,True
+methionine-sulfoxide,zwitterionic-form-1,4,geometries/methionine-sulfoxide__zwitterionic-form-1__c4.xyz,C[S@+]([O-])CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,sulfoxide S)",True,True
+methionine-sulfoxide,zwitterionic-form-1,5,geometries/methionine-sulfoxide__zwitterionic-form-1__c5.xyz,C[S@+]([O-])CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,sulfoxide S)",True,True
+methionine-sulfoxide,zwitterionic-form-1,6,geometries/methionine-sulfoxide__zwitterionic-form-1__c6.xyz,C[S@+]([O-])CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,sulfoxide S)",True,True
+methionine-sulfoxide,zwitterionic-form-1,8,geometries/methionine-sulfoxide__zwitterionic-form-1__c8.xyz,C[S@+]([O-])CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,sulfoxide S)",True,True
+methionine-sulfoxide,zwitterionic-form-1,10,geometries/methionine-sulfoxide__zwitterionic-form-1__c10.xyz,C[S@+]([O-])CC[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,sulfoxide S)",True,True
+methylserine,zwitterionic-form-1,1,geometries/methylserine__zwitterionic-form-1__c1.xyz,C[C@@]([NH3+])(CO)C(=O)[O-],True,True,True,(2R),True,True
+methylserine,zwitterionic-form-1,2,geometries/methylserine__zwitterionic-form-1__c2.xyz,C[C@@]([NH3+])(CO)C(=O)[O-],True,True,True,(2R),True,True
+norvaline,zwitterionic,1,geometries/norvaline__zwitterionic__c1.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,2,geometries/norvaline__zwitterionic__c2.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,3,geometries/norvaline__zwitterionic__c3.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,4,geometries/norvaline__zwitterionic__c4.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,5,geometries/norvaline__zwitterionic__c5.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,6,geometries/norvaline__zwitterionic__c6.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,7,geometries/norvaline__zwitterionic__c7.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,8,geometries/norvaline__zwitterionic__c8.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,10,geometries/norvaline__zwitterionic__c10.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+norvaline,zwitterionic,11,geometries/norvaline__zwitterionic__c11.xyz,CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+ornithine,cationic-form-1,1,geometries/ornithine__cationic-form-1__c1.xyz,[NH3+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+ornithine,cationic-form-1,2,geometries/ornithine__cationic-form-1__c2.xyz,[NH3+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+ornithine,cationic-form-1,3,geometries/ornithine__cationic-form-1__c3.xyz,[NH3+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+ornithine,cationic-form-1,4,geometries/ornithine__cationic-form-1__c4.xyz,[NH3+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+ornithine,cationic-form-1,5,geometries/ornithine__cationic-form-1__c5.xyz,[NH3+]CCC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2S),True,True
+phenylalanine,zwitterionic,1,geometries/phenylalanine__zwitterionic__c1.xyz,[NH3+][C@@H](Cc1ccccc1)C(=O)[O-],True,True,True,L (2S),True,True
+phenylalanine,zwitterionic,2,geometries/phenylalanine__zwitterionic__c2.xyz,[NH3+][C@@H](Cc1ccccc1)C(=O)[O-],True,True,True,L (2S),True,True
+pipecolic-acid,zwitterionic,1,geometries/pipecolic-acid__zwitterionic__c1.xyz,O=C([O-])[C@@H]1CCCC[NH2+]1,True,True,True,L (2S),True,True
+pipecolic-acid,zwitterionic,2,geometries/pipecolic-acid__zwitterionic__c2.xyz,O=C([O-])[C@@H]1CCCC[NH2+]1,True,True,True,L (2S),True,True
+pipecolic-acid,zwitterionic,5,geometries/pipecolic-acid__zwitterionic__c5.xyz,O=C([O-])[C@@H]1CCCC[NH2+]1,True,True,True,L (2S),True,True
+proline,zwitterionic,1,geometries/proline__zwitterionic__c1.xyz,O=C([O-])[C@@H]1CCC[NH2+]1,True,True,True,L (2S),True,True
+proline,zwitterionic,2,geometries/proline__zwitterionic__c2.xyz,O=C([O-])[C@@H]1CCC[NH2+]1,True,True,True,L (2S),True,True
+s-methylcysteine,zwitterionic,3,geometries/s-methylcysteine__zwitterionic__c3.xyz,CSC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2R),True,True
+s-methylcysteine,zwitterionic,4,geometries/s-methylcysteine__zwitterionic__c4.xyz,CSC[C@H]([NH3+])C(=O)[O-],True,True,True,L (2R),True,True
+sarcosine,zwitterionic,1,geometries/sarcosine__zwitterionic__c1.xyz,C[NH2+]CC(=O)[O-],True,True,True,achiral,True,True
+sarcosine,zwitterionic,2,geometries/sarcosine__zwitterionic__c2.xyz,C[NH2+]CC(=O)[O-],True,True,True,achiral,True,True
+serine,zwitterionic-form-1,1,geometries/serine__zwitterionic-form-1__c1.xyz,[NH3+][C@@H](CO)C(=O)[O-],True,True,True,L (2S),True,True
+serine,zwitterionic-form-1,2,geometries/serine__zwitterionic-form-1__c2.xyz,[NH3+][C@@H](CO)C(=O)[O-],True,True,True,L (2S),True,True
+taurine,zwitterionic,1,geometries/taurine__zwitterionic__c1.xyz,[NH3+]CCS(=O)(=O)[O-],True,True,True,achiral,True,True
+taurine,zwitterionic,2,geometries/taurine__zwitterionic__c2.xyz,[NH3+]CCS(=O)(=O)[O-],True,True,True,achiral,True,True
+threonine,zwitterionic-form-1,1,geometries/threonine__zwitterionic-form-1__c1.xyz,C[C@@H](O)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+threonine,zwitterionic-form-1,2,geometries/threonine__zwitterionic-form-1__c2.xyz,C[C@@H](O)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+threonine,zwitterionic-form-1,3,geometries/threonine__zwitterionic-form-1__c3.xyz,C[C@@H](O)[C@H]([NH3+])C(=O)[O-],True,True,True,"L (2S,3R)",True,True
+trans-4-hydroxy-L-proline,zwitterionic-form-1,1,geometries/trans-4-hydroxy-L-proline__zwitterionic-form-1__c1.xyz,O=C([O-])[C@@H]1C[C@@H](O)C[NH2+]1,True,True,True,"L (2S,4R)",True,True
+trans-4-hydroxy-L-proline,zwitterionic-form-1,2,geometries/trans-4-hydroxy-L-proline__zwitterionic-form-1__c2.xyz,O=C([O-])[C@@H]1C[C@@H](O)C[NH2+]1,True,True,True,"L (2S,4R)",True,True
+trans-5-hydroxy-L-pipecolic-acid,zwitterionic-form-1,2,geometries/trans-5-hydroxy-L-pipecolic-acid__zwitterionic-form-1__c2.xyz,O=C([O-])[C@@H]1CC[C@@H](O)C[NH2+]1,True,True,True,"L (2S,5R)",True,True
+trans-5-hydroxy-L-pipecolic-acid,zwitterionic-form-1,3,geometries/trans-5-hydroxy-L-pipecolic-acid__zwitterionic-form-1__c3.xyz,O=C([O-])[C@@H]1CC[C@@H](O)C[NH2+]1,True,True,True,"L (2S,5R)",True,True
+tryptophan,zwitterionic-form-1,1,geometries/tryptophan__zwitterionic-form-1__c1.xyz,[NH3+][C@H](Cc1c[nH]c2ccccc12)C(=O)[O-],True,True,True,D (2R),True,True
+tryptophan,zwitterionic-form-1,2,geometries/tryptophan__zwitterionic-form-1__c2.xyz,[NH3+][C@H](Cc1c[nH]c2ccccc12)C(=O)[O-],True,True,True,D (2R),True,True
+tryptophan,zwitterionic-form-1,3,geometries/tryptophan__zwitterionic-form-1__c3.xyz,[NH3+][C@H](Cc1c[nH]c2ccccc12)C(=O)[O-],True,True,True,D (2R),True,True
+tryptophan,zwitterionic-form-1,4,geometries/tryptophan__zwitterionic-form-1__c4.xyz,[NH3+][C@H](Cc1c[nH]c2ccccc12)C(=O)[O-],True,True,True,D (2R),True,True
+tyrosine,zwitterionic-form-1,1,geometries/tyrosine__zwitterionic-form-1__c1.xyz,[NH3+][C@@H](Cc1ccc(O)cc1)C(=O)[O-],True,True,True,L (2S),True,True
+tyrosine,zwitterionic-form-1,2,geometries/tyrosine__zwitterionic-form-1__c2.xyz,[NH3+][C@@H](Cc1ccc(O)cc1)C(=O)[O-],True,True,True,L (2S),True,True
+tyrosine,zwitterionic-form-1,3,geometries/tyrosine__zwitterionic-form-1__c3.xyz,[NH3+][C@@H](Cc1ccc(O)cc1)C(=O)[O-],True,True,True,L (2S),True,True
+valine,zwitterionic,1,geometries/valine__zwitterionic__c1.xyz,CC(C)[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+valine,zwitterionic,2,geometries/valine__zwitterionic__c2.xyz,CC(C)[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
+valine,zwitterionic,3,geometries/valine__zwitterionic__c3.xyz,CC(C)[C@@H]([NH3+])C(=O)[O-],True,True,True,D (2R),True,True
